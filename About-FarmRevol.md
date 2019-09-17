@@ -6,7 +6,7 @@ Our solution approach: Our solution provides a platform for both farmers and con
 1.REGISTRATION:
     • Farmer Registration
     • Consumer Registration
-    2. STAKEHOLDERS:
+2. STAKEHOLDERS:
     • Farmers
     • Consumers
     • Middle-man
@@ -14,38 +14,44 @@ Our solution approach: Our solution provides a platform for both farmers and con
     • Pesticide Sellers
     • Transportation agencies
     • Shareholders of the company
-    3. FEATURES:
+3. FEATURES:
     • Communication establishment for Farmer and Consumer.
     • A chat bot for communication purpose
-    4. USER-FLOW:
+4. USER-FLOW:
     • Landing-Page
     • Common Login Page for Consumer and Farmer
     • Farmer Registration
-    • Farmer Landing Page ->Edit-Profile for Farmer ->Farmer can Upload farm ->Farmer can update farm details ->Farmer can delete farm ->Farmer can view orders he got
+    • Farmer Landing Page ->Edit-Profile for Farmer ->Farmer can Upload farm ->Farmer can update farm details - 
+    >Farmer can delete farm ->Farmer can view orders he got
     • Farmer Logout
     • Consumer Registration
-    • Consumer Landing Page -> Can see Recommended lands ->Consumer can Search for crops ->Consumer can book the land after searching for desired crop  -> Consumer can view his orders
+    • Consumer Landing Page -> Can see Recommended lands ->Consumer can Search for crops ->Consumer can book the 
+    land after searching for desired crop  -> Consumer can view his orders
     • Consumer Logout
     • A chat bot will be there in every page for helping.
     5. MICROSERVICES:
-    • Login Microservice - Its contains fields like email and password and role based authentication is done along with forgot password.
-    • Farmer Microservice- It contains Farmers details like Full Name,email,password,phone number,Aadhar,Address and list of lands that are uploaded by farmer
+    • Login Microservice - Its contains fields like email and password and role based authentication is done 
+    along with forgot password.
+    • Farmer Microservice- It contains Farmers details like Full Name,email,password,phone number,Aadhar,Address 
+    and list of lands that are uploaded by farmer
     • Consumer Microservice- It contains Consumer details like FullName,password,email,phone number,address.
-    • Booking Microservice-It modifies the consumer Orders and farmer Orders  and sends the data to the consumer microservice and farmer microservice respectively.
-    • Search Service- It contains lands based on crop. A consumer can search any crop and get the lands where that crop is grown
+    • Booking Microservice-It modifies the consumer Orders and farmer Orders  and sends the data to the consumer 
+    microservice and farmer microservice respectively.
+    • Search Service- It contains lands based on crop. A consumer can search any crop and get the lands where 
+      that crop is grown
     • Recommendation Microservice- DonationId,CauseID,RecipientId,DonorId,Amount(MongoDb).
     • Recommendation Microservices-
-    6. LOGIN SCREEN:
+6. LOGIN SCREEN:
     • Email ID
     • Password
     • Register as either farmer or consumer if new user
-    7. FARMER INFORMATION:
+7. FARMER INFORMATION:
     • Full Name
     • Mail Id
     • Phone Number
     • Password
       
-    8. CONSUMER INFORMATION:
+8. CONSUMER INFORMATION:
     • Name
     • Mail Id
     • Phone Number
